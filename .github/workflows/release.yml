@@ -110,6 +110,6 @@ jobs:
           name: OnlyOne ${{ github.ref_name }}
           generate_release_notes: false
           body: |
-            恢复Google translate图标包
+            更新Google Translate图标
           files: ${{ env.APK_PATH }}
           fail_on_unmatched_files: true
