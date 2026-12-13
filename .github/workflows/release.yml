@@ -110,6 +110,6 @@ jobs:
           name: OnlyOne ${{ github.ref_name }}
           generate_release_notes: false
           body: |
-            删去部分过时图标
+            删除Google translate图标包
           files: ${{ env.APK_PATH }}
           fail_on_unmatched_files: true

@@ -516,10 +516,6 @@
     <item
         component="ComponentInfo{com.google.android.apps.podcasts/com.google.android.apps.podcasts.PodcastsActivity}"
         drawable="com_google_android_apps_podcasts" />
-    <!-- Google Translate -->
-    <item
-        component="ComponentInfo{com.google.android.apps.translate/com.google.android.apps.translate.TranslateActivity}"
-        drawable="com_google_android_apps_translate" />
     <!-- Google WearOS -->
     <item
         component="ComponentInfo{com.google.android.wearable.app/com.google.android.clockwork.companion.StatusActivity}"
