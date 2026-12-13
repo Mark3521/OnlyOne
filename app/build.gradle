@@ -23,8 +23,8 @@ android {
         applicationId "com.android.iconpack.onlyone"
         minSdk 30
         targetSdk 31
-        versionCode 1047
-        versionName '3.3.5'
+        versionCode 1048
+        versionName '3.3.6'
 
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
     }
