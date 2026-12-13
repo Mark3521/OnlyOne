@@ -1,0 +1,20 @@
+{
+  "version": 3,
+  "artifactType": {
+    "type": "APK",
+    "kind": "Directory"
+  },
+  "applicationId": "com.android.iconpack.onlyone",
+  "variantName": "release",
+  "elements": [
+    {
+      "type": "SINGLE",
+      "filters": [],
+      "attributes": [],
+      "versionCode": 1031,
+      "versionName": "3.1",
+      "outputFile": "OnlyOne-1031-3.1-release.apk"
+    }
+  ],
+  "elementType": "File"
+}
